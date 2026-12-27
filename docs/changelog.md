@@ -36,3 +36,5 @@ Changes:
 - Implemented core models, abstractions, platform providers, AES-GCM encryption, secret redaction, JSON deep-merging, and export/import/rollback services.
 - Added the CLI entry point supporting `export`, `import`, and `rollback` commands.
 - Added unit, integration, and repository compliance tests.
+- Expanded `README.md` with prerequisites, usage examples, and disclaimers.
+- Excluded `antigravity/crashes/` by default and handled locked files during export.
