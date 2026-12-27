@@ -12,6 +12,7 @@ public static class PathNormalizer
     {
         "antigravity/brain/",
         "antigravity/logs/",
+        "antigravity/crashes/",
         "antigravity/cache/",
         "antigravity/conversations/",
         "antigravity/.system_generated/"

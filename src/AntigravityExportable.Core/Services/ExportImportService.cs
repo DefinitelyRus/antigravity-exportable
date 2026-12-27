@@ -287,7 +287,19 @@ public sealed class ExportImportService
                 continue;
             }
 
-            string content = _fileSystem.ReadAllText(fullPath);
+            string content;
+            try
+            {
+                content = _fileSystem.ReadAllText(fullPath);
+            }
+            catch (IOException)
+            {
+                continue;
+            }
+            catch (UnauthorizedAccessException)
+            {
+                continue;
+            }
             if (redact)
             {
                 content = SecretRedactor.RedactText(content);

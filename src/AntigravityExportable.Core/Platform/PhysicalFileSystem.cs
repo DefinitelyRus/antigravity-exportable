@@ -39,7 +39,13 @@ public sealed class PhysicalFileSystem : IFileSystem
     /// <inheritdoc />
     public string ReadAllText(string path)
     {
-        return File.ReadAllText(path);
+        using FileStream stream = new(
+            path,
+            FileMode.Open,
+            FileAccess.Read,
+            FileShare.ReadWrite);
+        using StreamReader reader = new(stream);
+        return reader.ReadToEnd();
     }
 
     /// <inheritdoc />
