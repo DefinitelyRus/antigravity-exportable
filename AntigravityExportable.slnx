@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AntigravityExportable.Cli/AntigravityExportable.Cli.csproj" />
+    <Project Path="src/AntigravityExportable.Core/AntigravityExportable.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AntigravityExportable.Tests/AntigravityExportable.Tests.csproj" />
+  </Folder>
+</Solution>
