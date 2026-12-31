@@ -6,3 +6,4 @@ obj/
 TestResults/
 publish/
 antigravity-export-*.json
+.vscode/settings.json
